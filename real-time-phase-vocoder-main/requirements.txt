@@ -1,0 +1,11 @@
+# Updated requirements.txt
+numpy>=2.0.0
+scipy>=1.7.0
+soundfile>=0.10.0
+librosa>=0.10.0  # Updated to ensure NumPy 2.x compatibility
+numba>=0.59.0    # Updated for NumPy 2.x support
+sounddevice>=0.4.0
+matplotlib>=3.8.0  # Updated for NumPy 2.x
+tqdm>=4.0.0
+cffi>=1.17.1
+pyparsing>=3.0.0
